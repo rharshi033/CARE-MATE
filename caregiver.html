@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareMate - Caregiver Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="medicine-container caregiver-container">
+
+    <h1>💙 CareMate</h1>
+    <div class="language-selection">
+    <label for="languageSelector">Choose Language</label>
+
+    <select id="languageSelector">
+        <option value="en">English</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिन्दी</option>
+    </select>
+</div>
+    <h2>Caregiver Dashboard</h2>
+
+    <p>Monitor senior citizen medicine records</p>
+
+    <div class="caregiver-card">
+        <h2>Senior Citizen Details</h2>
+
+        <p><strong>Name:</strong>
+            <span id="seniorName">Loading...</span>
+        </p>
+
+        <p><strong>Mobile:</strong>
+            <span id="seniorPhone">Loading...</span>
+        </p>
+
+        <a id="callSenior" class="call-button">
+            📞 Call Senior Citizen
+        </a>
+    </div>
+
+    <h2>Medicine Summary</h2>
+
+    <div class="history-summary">
+
+        <div class="history-box">
+            <h2 id="totalMedicines">0</h2>
+            <p>Total Medicines</p>
+        </div>
+
+        <div class="history-box">
+            <h2 id="takenCount">0</h2>
+            <p>Medicines Taken</p>
+        </div>
+
+        <div class="history-box">
+            <h2 id="missedCount">0</h2>
+            <p>Medicines Missed</p>
+        </div>
+
+    </div>
+
+    <h2>Medicine Records</h2>
+
+    <div id="caregiverHistory">
+        <p>No medicine records available.</p>
+    </div>
+
+    <button class="primary-button" id="refreshRecords">
+        Refresh Records
+    </button>
+
+    <button class="secondary-button"
+        onclick="window.location.href='dashboard.html'">
+        Back to Dashboard
+    </button>
+
+</div>
+
+<script src="caregiver.js"></script>
+<script src="language.js"></script>
+
+</body>
+</html>

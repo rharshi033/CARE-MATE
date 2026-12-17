@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareMate - Medicine History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="medicine-container">
+
+    <h1>💙 CareMate</h1>
+    <div class="language-selection">
+    <label for="languageSelector">Choose Language</label>
+
+    <select id="languageSelector">
+        <option value="en">English</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिन्दी</option>
+    </select>
+</div>
+
+    <h2>Medicine History</h2>
+
+    <p>Your medicine records</p>
+
+    <div class="history-summary">
+        <div class="history-box">
+            <h2 id="takenCount">0</h2>
+            <p>Medicines Taken</p>
+        </div>
+
+        <div class="history-box">
+            <h2 id="missedCount">0</h2>
+            <p>Medicines Missed</p>
+        </div>
+    </div>
+
+    <h2>All Records</h2>
+
+    <div id="historyList"></div>
+
+    <button class="secondary-button"
+        onclick="window.location.href='reminders.html'">
+        Back to Reminders
+    </button>
+
+    <button class="secondary-button"
+        onclick="window.location.href='dashboard.html'">
+        Back to Dashboard
+    </button>
+
+</div>
+
+<script src="history.js"></script>
+<script src="language.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,357 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #e5f5ff, #f5fbff);
+    font-family: Arial, sans-serif;
+}
+
+.container,
+.login-container {
+    background: white;
+    width: 100%;
+    max-width: 430px;
+    padding: 30px 24px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(40,100,140,0.15);
+}
+
+.doctor-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto;
+}
+
+h1 {
+    color: #1976a5;
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+h2 {
+    color: #264b60;
+    font-size: 23px;
+    margin-top: 25px;
+}
+
+p {
+    color: #718794;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.language-section {
+    text-align: left;
+    margin-top: 30px;
+}
+
+.language-section label,
+.input-section label {
+    display: block;
+    color: #31576d;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+select,
+.input-section input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #b5d9e9;
+    border-radius: 10px;
+    background: white;
+    font-size: 16px;
+}
+
+.primary-button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 12px;
+    background: #2389bd;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.secondary-button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #e4f4ff;
+    color: #1976a5;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.input-section {
+    text-align: left;
+    margin-top: 22px;
+}
+
+.input-section input {
+    font-size: 16px;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+footer {
+    margin-top: 25px;
+    color: #718794;
+    font-size: 13px;
+}
+
+#loginStatus {
+    color: #d9534f;
+    font-size: 14px;
+    margin-top: 12px;
+}
+/* MY MEDICINES PAGE */
+
+.medicine-container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(40,100,140,0.15);
+}
+
+.medicine-container h1,
+.medicine-container h2 {
+    text-align: center;
+    color: #1976a5;
+}
+
+.medicine-container p {
+    color: #526b7a;
+}
+
+.medicine-form {
+    background: #f1f9fd;
+    padding: 18px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.medicine-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    color: #31576d;
+    font-weight: bold;
+}
+
+.medicine-form input,
+.medicine-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #b5d9e9;
+    border-radius: 9px;
+    font-size: 16px;
+}
+
+.medicine-list {
+    margin-top: 25px;
+}
+
+.medicine-card {
+    background: #eaf6fc;
+    border-left: 5px solid #2389bd;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.medicine-card h3 {
+    color: #1976a5;
+}
+
+.delete-button {
+    background: #d9534f;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#medicineStatus {
+    color: #1976a5;
+    text-align: center;
+}
+/* MEDICINE REMINDER PAGE */
+
+.reminder-status {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.reminder-status h2 {
+    color: #1976a5;
+}
+
+.reminder-status .medicine-card {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.reminder-status .medicine-card h3 {
+    font-size: 21px;
+}
+
+.reminder-status .medicine-card p {
+    font-size: 17px;
+}
+
+#reminderMessage {
+    text-align: center;
+    color: #1976a5;
+    font-weight: bold;
+    margin-top: 18px;
+}
+/* MEDICINE HISTORY PAGE */
+
+.history-summary {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.history-box {
+    flex: 1;
+    padding: 15px 8px;
+    border-radius: 12px;
+    background: #eaf6fc;
+    text-align: center;
+}
+
+.history-box h2 {
+    color: #1976a5;
+    font-size: 27px;
+    margin: 5px;
+}
+
+.history-box p {
+    font-size: 14px;
+    margin: 5px;
+}
+
+#historyList .medicine-card {
+    margin-bottom: 15px;
+    background: #f0f8fc;
+}
+/* CAREGIVER DASHBOARD */
+
+.caregiver-container {
+    max-width: 600px;
+}
+
+.caregiver-card {
+    background: #eaf6fc;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.caregiver-card h2 {
+    color: #1976a5;
+}
+
+.caregiver-card p {
+    font-size: 17px;
+    margin: 15px 0;
+    overflow-wrap: anywhere;
+}
+
+.call-button {
+    display: block;
+    text-align: center;
+    background: #218838;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.caregiver-container .history-summary {
+    flex-wrap: wrap;
+}
+
+.caregiver-container .history-box {
+    min-width: 100px;
+}
+/* EMERGENCY ASSISTANCE PAGE */
+
+.emergency-container {
+    text-align: center;
+}
+
+.emergency-card {
+    background: #eaf6fc;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 25px;
+    text-align: left;
+}
+
+.emergency-card label {
+    display: block;
+    margin: 15px 0 8px;
+    color: #31576d;
+    font-weight: bold;
+}
+
+.emergency-card input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #b5d9e9;
+    border-radius: 9px;
+    font-size: 17px;
+}
+
+.sos-section {
+    margin: 30px 0;
+}
+
+.sos-button {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: #e53935;
+    color: white;
+    border: 7px solid #ffcaca;
+    font-size: 27px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 20px auto;
+}
+
+.sos-button:active {
+    transform: scale(0.95);
+}
+
+#emergencyMessage,
+#contactStatus {
+    color: #1976a5;
+    font-weight: bold;
+    text-align: center;
+    margin: 15px 0;
+}

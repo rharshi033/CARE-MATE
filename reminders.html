@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareMate - Medicine Reminders</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="medicine-container">
+
+    <h1>💙 CareMate</h1>
+    <div class="language-selection">
+    <label for="languageSelector">Choose Language</label>
+
+    <select id="languageSelector">
+        <option value="en">English</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिन्दी</option>
+    </select>
+</div>
+    <h2>Medicine Reminders</h2>
+
+    <p id="reminderWelcome">Your daily medicine schedule</p>
+
+    <div class="reminder-status">
+        <h2>Today's Medicines</h2>
+        <div id="reminderList"></div>
+    </div>
+
+    <button class="primary-button" id="startReminder">
+        Start Medicine Reminders
+    </button>
+
+    <p id="reminderMessage"></p>
+
+    <button class="secondary-button"
+            onclick="window.location.href='medicines.html'">
+        Back to My Medicines
+    </button>
+
+    <button class="secondary-button"
+            onclick="window.location.href='dashboard.html'">
+            <button class="primary-button"
+onclick="window.location.href='history.html'">
+    Medicine History
+</button>
+        Back to Dashboard
+    </button>
+
+</div>
+
+<script src="reminders.js"></script>
+<script src="language.js"></script>
+
+</body>
+</html>

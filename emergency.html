@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareMate - Emergency Assistance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="medicine-container emergency-container">
+
+    <h1>💙 CareMate</h1>
+    <div class="language-selection">
+    <label for="languageSelector">Choose Language</label>
+
+    <select id="languageSelector">
+        <option value="en">English</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिन्दी</option>
+    </select>
+</div>
+    <h2 data-i18n="emergency">Emergency Assistance</h2>
+
+    <p data-i18n="help">
+    You can contact your caregiver whenever you need help.
+</p>
+
+    <div class="emergency-card">
+
+        <h2 data-i18n="caregiver">Caregiver Contact</h2>
+
+        <label for="caregiverPhone">Caregiver Mobile Number</label>
+
+        <input
+            type="tel"
+            id="caregiverPhone"
+            maxlength="10"
+            placeholder="Enter 10 digit mobile number">
+
+        <button class="primary-button" id="saveContact">
+            <button class="primary-button"
+id="saveContact"
+data-i18n="save">
+    Save Contact
+</button>
+        </button>
+
+        <p id="contactStatus"></p>
+
+    </div>
+
+    <div class="sos-section">
+
+        <h2>Need Immediate Help?</h2>
+
+        <button id="sosButton"
+class="sos-button"
+data-i18n="sos">
+    SOS Emergency
+</button>
+
+        <p id="emergencyMessage">
+            Press SOS to call your caregiver.
+        </p>
+
+    </div>
+
+   <button
+    class="secondary-button"
+    data-i18n="back"
+    onclick="window.location.href='dashboard.html'">
+    Back to Dashboard
+</button>
+</div>
+
+<script src="emergency.js"></script>
+<script src="language.js"></script>
+</body>
+</html>

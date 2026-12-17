@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareMate Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="doctor-logo">
+        💙
+    </div>
+
+    <h1>CareMate</h1>
+    <div class="language-selection">
+    <label for="languageSelector">Choose Language</label>
+
+    <select id="languageSelector">
+        <option value="en">English</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिन्दी</option>
+    </select>
+</div>
+
+    <h2>Welcome, <span id="seniorName"></span>!</h2>
+
+    <p data-i18n="successMessage">
+    You have successfully entered CareMate.
+</p>
+
+    <p id="seniorPhone"></p>
+
+   <button
+    class="primary-button"
+    data-i18n="medicines"
+    onclick="window.location.href='medicines.html'">
+    My Medicines
+</button>
+
+<button class="primary-button"
+data-i18n="caregiver"
+onclick="window.location.href='caregiver.html'">
+    Caregiver Dashboard
+</button>
+
+<button
+    class="primary-button"
+    data-i18n="emergency"
+    onclick="window.location.href='emergency.html'">
+    🚨 Emergency Assistance
+</button>
+
+    <button class="secondary-button" onclick="window.location.href='index.html'">
+        Logout
+    </button>
+
+</div>
+
+<script>
+    document.getElementById("seniorName").textContent =
+        localStorage.getItem("caremateName") || "Senior Citizen";
+
+    document.getElementById("seniorPhone").textContent =
+        localStorage.getItem("carematePhone") || "";
+</script>
+<script src="language.js"></script>
+</body>
+</html>
